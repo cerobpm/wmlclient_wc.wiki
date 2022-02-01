@@ -44,7 +44,7 @@ Parse XML response and for each *timeSeries->values->value* get *dateTimeUTC* at
 
 means a value of 0.01 observed at 2022-01-01 12:00:00 UTC
 
-Please check the related SOAPUI project file: [whos_plata_cuahsi_1_1.xml](whos_plata_cuahsi_1_1.xml)
+Please check the related SOAPUI project file: [whos_plata_cuahsi_1_1.xml](https://github.com/cerobpm/wmlclient_wc/blob/master/SoapUI/whos_plata_cuahsi_1_1.xml)
 
 #### Other useful links
 - https://github.com/cerobpm/wmlclient_wc - WOFWS client web application and Nodejs library - code repository   
