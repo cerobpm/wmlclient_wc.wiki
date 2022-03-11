@@ -3,8 +3,9 @@
 
 ## Basic use instructions
 
-Official documentation: https://his.cuahsi.org/wofws.html
-WHOS-Plata URL: http://whos.geodab.eu/gs-service/services/essi/view/plata/cuahsi_1_1.asmx?WSDL
+- Official documentation: [https://his.cuahsi.org/wofws.html](https://his.cuahsi.org/wofws.html)
+- WHOS-Plata URL: http://whos.geodab.eu/gs-service/services/essi/token/{your-personal-token}/view/plata/cuahsi_1_1.asmx?WSDL
+- Registration form: [https://whos.geodab.eu/gs-service/whos/registration.html](https://whos.geodab.eu/gs-service/whos/registration.html)
 
  ### I. Metadata harvest
 
