@@ -1,8 +1,9 @@
 # CUAHSI WOF REST API use example with python - download data in waterML2 format
 	import requests
 	from lxml import etree
+	token = "your_personal_token" # <- get registered here: https://whos.geodab.eu/gs-service/whos/registration.html
 ## get sites
-	url = "https://whos.geodab.eu/gs-service/services/essi/view/whos-plata/cuahsi_1_1.asmx"
+	url = "https://whos.geodab.eu/gs-service/services/essi/token/%s/view/whos-plata/cuahsi_1_1.asmx" % token
 	params = {
 		"request": "GetSitesByBoxObject",
 		"west": -62.71667000000001,
@@ -21,7 +22,7 @@
 	matches = exml.xpath("./soap:Body/his:GetSitesByBoxObjectResponse/wml:sitesResponse/wml:site/wml:siteInfo/wml:siteCode",namespaces=namespaces)
 	siteCodes = [x.text for x in matches]
 ## get site info
-	url = "https://whos.geodab.eu/gs-service/services/essi/view/whos-plata/cuahsi_1_1.asmx"
+	url = "https://whos.geodab.eu/gs-service/services/essi/token/%s/view/whos-plata/cuahsi_1_1.asmx" % token
 	params = {
 	"request": "GetSiteInfo",
 	"site": siteCodes[0] # "0009BBB009E7F4067B498FC0073C2AA63D064D27"
@@ -46,7 +47,7 @@
 	endTime = match.find("./wml:variableTimeInterval/wml:endDateTimeUTC",namespaces=namespaces).text
 	endTimes.append(endTime)
 ## get values in wml2 format
-	url = "https://whos.geodab.eu/gs-service/services/essi/view/whos-plata/cuahsi_1_1.asmx"
+	url = "https://whos.geodab.eu/gs-service/services/essi/token/%s/view/whos-plata/cuahsi_1_1.asmx" % token
 	params = {
 		"request": "GetValuesObject",
 		"site": siteCodes[0],
