@@ -5,7 +5,7 @@
 
 - Official documentation: [https://his.cuahsi.org/wofws.html](https://his.cuahsi.org/wofws.html)
 - WHOS-Plata URL: http://whos.geodab.eu/gs-service/services/essi/token/{your-personal-token}/view/plata/cuahsi_1_1.asmx?WSDL
-- Registration form: [https://whos.geodab.eu/gs-service/whos/registration.html](https://whos.geodab.eu/gs-service/whos/registration.html)
+- Registration form (provides a personal token): [https://whos.geodab.eu/gs-service/whos/registration.html](https://whos.geodab.eu/gs-service/whos/registration.html)
 
  ### I. Metadata harvest
 
@@ -27,7 +27,7 @@
 	- *variable->timeScale->unit->unitName*
 	- *variable->timeScale->timeSupport*
   
-   From **variableName** you should be able to find the PARAMETERS P, H and Q. For example "nivel agua" means H. Note that the variable names vary between sources; a complete mapping of variables into the hydrology ontology may be found here: http://gs-service-production.geodab.eu/gs-service/services/essi/view/whos-plata/semantic
+   From **variableName** you should be able to find the PARAMETERS P, H and Q. For example "nivel agua" means H. Note that the variable names vary between sources; a complete mapping of variables into the hydrology ontology may be found here: http://gs-service-production.geodab.eu/gs-service/services/essi/token/{your-personal-token}/view/whos-plata/semantic
   From the *timeScale* tag you should be able to get the TEMPORAL RESOLUTION, for example:
 		*variable->timeScale->unit->unitName* = "hora"
 		*variable->timeScale->timeSupport* = 3.0
