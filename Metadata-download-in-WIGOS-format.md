@@ -1,0 +1,3 @@
+Please follow the link below to access the jupyter notebook containing functions to discover and download metadata records in WIGOS format published by the WHOS broker through its [OAI-PMH endpoint](https://github.com/jbianchi81/whos-tools/blob/main/notebooks/oai_client.ipynb). See the specification [here](https://www.openarchives.org/pmh/).
+
+[OAI-PMH client jupyter notebook](https://github.com/jbianchi81/whos-tools/blob/main/notebooks/oai_client.ipynb)
